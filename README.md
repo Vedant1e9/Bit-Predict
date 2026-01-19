@@ -6,7 +6,7 @@ This project is part of a series on TensorFlow and deep learning, aiming to prov
 
 ---
 
-## 📋 Project Overview
+## Project Overview
 
 Time series forecasting is about predicting future values based on previously observed data over time. Here, we use the historical prices of Bitcoin (from 2013 to 2021) to experiment with several deep learning models for forecasting.
 
