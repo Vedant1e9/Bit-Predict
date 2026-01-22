@@ -1,4 +1,4 @@
-# BitPredict 💰📈
+# BitPredict
 
 Welcome to **BitPredict**, a project focused on using deep learning for time series forecasting to predict the price of Bitcoin. 📊🚀
 
